@@ -12,7 +12,7 @@ steps:
   inputs:
     provider: 'azurerm'
     command: 'init'
-    backendServiceArm: '<your-service-connection-name>'
+    backendServiceArm: 'terraform-azure-connection'
     backendAzureRmResourceGroupName: '<resource-group-name>'
     backendAzureRmStorageAccountName: '<storage-account-name>'
     backendAzureRmContainerName: '<container-name>'
@@ -23,4 +23,4 @@ steps:
   inputs:
     provider: 'azurerm'
     command: 'plan'
-    environmentServiceNameAzureRM: '<your-service-connection-name>'
+    environmentServiceNameAzureRM: 'terraform-azure-connection'
